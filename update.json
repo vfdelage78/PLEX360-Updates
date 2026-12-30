@@ -1,6 +1,6 @@
 {
-  "version": "1.3.5",
-  "download_url": "https://github.com/vfdelage78/PLEX360-Updates/releases/download/agent-v1.3.5/PLEX360-Agent-Windows-x64.msi",
-  "sha256": "F376F5FAD1DA746355E7D341E3E99546C5FDE59D0F79DFD4DEDBFB97022388D7",
-  "notes": "Correction définitive de l’icône PLEX360 dans la zone de notification. Ajout d’un démarrage automatique dans la session utilisateur et d’un raccourci Démarrer l’icône PLEX360 dans le menu Démarrer."
+    "version":  "1.3.7",
+    "download_url":  "https://github.com/vfdelage78/PLEX360-Updates/releases/download/agent-v1.3.7/PLEX360-Agent-Windows-x64.msi",
+    "sha256":  "A7FDCDC16D6801FD558CE40CD7A082992E020BB3C6E9D3033A0A9230D5548AD7",
+    "notes":  "Recherche automatique au démarrage puis toutes les 15 minutes quand l’icône Windows est active. Téléchargement avec barre de progression, annulation et vérification SHA-256. Inclut les corrections du service Windows de la version 1.3.6."
 }
